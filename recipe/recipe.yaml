@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.42.2"
+  version: "3.42.3"
 
 package:
   name: sardana-nxsrecorder
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/nexdatas/sardana-nxs-recorder/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: d1602e95deae8e8c17860f2f15b7c28e9ec6b7e508213f3e08e9d5744f82f749
+  sha256: 3032ac407c892f781df6719e6d84d7533f2cfa7f2a6b209308579aa4a993c13d
 
 build:
   noarch: python
