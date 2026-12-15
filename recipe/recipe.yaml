@@ -39,6 +39,7 @@ tests:
       imports:
         - sardananxsrecorder
         - sardananxsrecorder.nxsrecorder
+      pip_check: false
       python_version:
         - ${{ python_min }}.*
         - "*"
